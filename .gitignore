@@ -1,0 +1,6 @@
+# Local Eclipse/JDK path settings
+.classpath
+
+# Java build output
+bin/
+*.class

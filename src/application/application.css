@@ -1,0 +1,217 @@
+.score-label {
+	-fx-padding: 8 14 9 14;
+	-fx-background-color: rgba(8, 13, 22, 0.68);
+	-fx-background-radius: 8;
+	-fx-border-color: rgba(255, 255, 255, 0.18);
+	-fx-border-width: 1;
+	-fx-border-radius: 8;
+	-fx-text-fill: #ffffff;
+	-fx-font-size: 20px;
+	-fx-font-weight: 800;
+}
+
+.difficulty-label {
+	-fx-padding: 8 18 9 18;
+	-fx-background-color: rgba(8, 13, 22, 0.72);
+	-fx-background-radius: 8;
+	-fx-border-width: 1;
+	-fx-border-radius: 8;
+	-fx-text-fill: #ffffff;
+	-fx-font-size: 18px;
+	-fx-font-weight: 900;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.34), 10, 0.2, 0, 3);
+}
+
+.difficulty-level-1 {
+	-fx-border-color: rgba(85, 247, 208, 0.66);
+	-fx-text-fill: #a8ffe9;
+}
+
+.difficulty-level-2 {
+	-fx-border-color: rgba(255, 212, 71, 0.72);
+	-fx-text-fill: #fff0a6;
+}
+
+.difficulty-level-3 {
+	-fx-border-color: rgba(255, 147, 72, 0.78);
+	-fx-text-fill: #ffd0a8;
+}
+
+.difficulty-level-4 {
+	-fx-border-color: rgba(255, 94, 112, 0.84);
+	-fx-text-fill: #ffb7c0;
+}
+
+.tutorial-overlay {
+	-fx-background-color: rgba(3, 7, 12, 0.72);
+}
+
+.tutorial-panel {
+	-fx-padding: 24 34 28 34;
+	-fx-background-color:
+		linear-gradient(to bottom, rgba(37, 45, 62, 0.98), rgba(11, 16, 27, 0.99));
+	-fx-background-radius: 20;
+	-fx-border-color: #55f7d0, #ffd447, rgba(9, 12, 20, 0.88);
+	-fx-border-width: 4, 2, 7;
+	-fx-border-insets: 0, 6, -4;
+	-fx-border-radius: 20, 14, 24;
+	-fx-effect:
+		dropshadow(gaussian, rgba(0, 0, 0, 0.66), 34, 0.28, 0, 12),
+		dropshadow(gaussian, rgba(84, 247, 208, 0.28), 18, 0.35, 0, 0);
+}
+
+.tutorial-title {
+	-fx-font-size: 34px;
+	-fx-font-weight: 900;
+	-fx-text-fill: #fff2a8;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.82), 5, 0.55, 0, 2);
+}
+
+.tutorial-image {
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.34), 10, 0.2, 0, 3);
+}
+
+.tutorial-start-button {
+	-fx-padding: 10 42 11 42;
+	-fx-background-color: linear-gradient(to bottom, #ffe985, #ffbd32);
+	-fx-background-radius: 14;
+	-fx-border-color: rgba(255, 255, 255, 0.62), #ab7411;
+	-fx-border-width: 1, 2;
+	-fx-border-insets: 0, 1;
+	-fx-border-radius: 14, 12;
+	-fx-text-fill: #1b2430;
+	-fx-font-size: 16px;
+	-fx-font-weight: 900;
+	-fx-cursor: hand;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.32), 10, 0.2, 0, 3);
+}
+
+.tutorial-start-button:hover {
+	-fx-background-color: linear-gradient(to bottom, #fff4a8, #ffd35c);
+}
+
+.game-over-overlay {
+	-fx-background-color: rgba(3, 7, 12, 0.66);
+}
+
+.game-over-panel {
+	-fx-padding: 28 38 34 38;
+	-fx-background-color:
+		linear-gradient(to bottom, rgba(37, 45, 62, 0.98), rgba(11, 16, 27, 0.99));
+	-fx-background-radius: 22;
+	-fx-border-color: #55f7d0, #ffd447, rgba(9, 12, 20, 0.88);
+	-fx-border-width: 4, 2, 7;
+	-fx-border-insets: 0, 6, -4;
+	-fx-border-radius: 22, 16, 26;
+	-fx-effect:
+		dropshadow(gaussian, rgba(0, 0, 0, 0.66), 34, 0.28, 0, 12),
+		dropshadow(gaussian, rgba(84, 247, 208, 0.28), 18, 0.35, 0, 0);
+}
+
+.game-over-eyebrow {
+	-fx-padding: 3 14 4 14;
+	-fx-background-color: rgba(68, 245, 207, 0.14);
+	-fx-background-radius: 999;
+	-fx-border-color: rgba(85, 247, 208, 0.72);
+	-fx-border-width: 1;
+	-fx-border-radius: 999;
+	-fx-text-fill: #8effdf;
+	-fx-font-size: 13px;
+	-fx-font-weight: 900;
+}
+
+.game-over-title {
+	-fx-font-size: 46px;
+	-fx-font-weight: 900;
+	-fx-text-fill: #fff2a8;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.82), 5, 0.55, 0, 2);
+}
+
+.game-over-reason {
+	-fx-font-size: 18px;
+	-fx-font-weight: 700;
+	-fx-text-fill: #eef7ff;
+	-fx-alignment: center;
+	-fx-text-alignment: center;
+}
+
+.game-over-score-caption {
+	-fx-padding: 8 0 0 0;
+	-fx-font-size: 13px;
+	-fx-font-weight: 900;
+	-fx-text-fill: #79f5d5;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.72), 4, 0.45, 0, 1);
+}
+
+.game-over-score-badge {
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.48), 18, 0.24, 0, 6);
+}
+
+.game-over-score-value {
+	-fx-font-size: 38px;
+	-fx-font-family: "Consolas";
+	-fx-font-weight: 900;
+	-fx-text-fill: #fff4a8;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.86), 6, 0.64, 0, 2);
+}
+
+.game-over-high-score {
+	-fx-padding: 2 16 4 16;
+	-fx-background-color: rgba(255, 212, 71, 0.12);
+	-fx-background-radius: 10;
+	-fx-border-color: rgba(255, 212, 71, 0.34);
+	-fx-border-width: 1;
+	-fx-border-radius: 10;
+}
+
+.game-over-high-score-caption {
+	-fx-font-size: 13px;
+	-fx-font-weight: 900;
+	-fx-text-fill: #ffd447;
+}
+
+.game-over-high-score-value {
+	-fx-font-size: 22px;
+	-fx-font-family: "Consolas";
+	-fx-font-weight: 900;
+	-fx-text-fill: #ffffff;
+}
+
+.game-over-hint {
+	-fx-font-size: 14px;
+	-fx-font-weight: 700;
+	-fx-text-fill: #c7d5e7;
+}
+
+.game-over-button-row {
+	-fx-padding: 2 0 0 0;
+}
+
+.game-over-button {
+	-fx-padding: 10 34 11 34;
+	-fx-background-color: linear-gradient(to bottom, #ffe985, #ffbd32);
+	-fx-background-radius: 14;
+	-fx-border-color: rgba(255, 255, 255, 0.62), #ab7411;
+	-fx-border-width: 1, 2;
+	-fx-border-insets: 0, 1;
+	-fx-border-radius: 14, 12;
+	-fx-text-fill: #1b2430;
+	-fx-font-size: 16px;
+	-fx-font-weight: 900;
+	-fx-cursor: hand;
+	-fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.32), 10, 0.2, 0, 3);
+}
+
+.game-over-button:hover {
+	-fx-background-color: linear-gradient(to bottom, #fff4a8, #ffd35c);
+}
+
+.game-over-button-secondary {
+	-fx-background-color: linear-gradient(to bottom, #71ffe0, #25c9a8);
+	-fx-border-color: rgba(255, 255, 255, 0.55), #087d68;
+	-fx-text-fill: #0f1b22;
+}
+
+.game-over-button-secondary:hover {
+	-fx-background-color: linear-gradient(to bottom, #9dffec, #4fe0c1);
+}
